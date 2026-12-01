@@ -8,6 +8,15 @@ Version History
 
 .. towncrier release notes start
 
+v0.24.1 (2026-12-01)
+====================
+
+New Features
+------------
+
+- Enabled leaky integrator. (`RSO-889 <https://rubinobs.atlassian.net//browse/RSO-889>`_)
+
+
 v0.24.0 (2026-11-11)
 ====================
 
