@@ -1,0 +1,1 @@
+Updated Camera and M2 Hexapods configurations to reduce idle time to 10 minutes.
