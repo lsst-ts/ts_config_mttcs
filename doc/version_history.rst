@@ -8,6 +8,15 @@ Version History
 
 .. towncrier release notes start
 
+v0.24.2 (2026-12-02)
+====================
+
+Other Changes and Additions
+---------------------------
+
+- Updated Camera and M2 Hexapods configurations to reduce idle time to 10 minutes. (`SSW-3288 <https://rubinobs.atlassian.net//browse/SSW-3288>`_)
+
+
 v0.24.1 (2026-12-01)
 ====================
 
