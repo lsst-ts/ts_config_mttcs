@@ -1,1 +1,0 @@
-In MTAOS ``init.yaml``, increased the PID ``max_integral`` limits for Camera dx and dy from 100 to 1000.

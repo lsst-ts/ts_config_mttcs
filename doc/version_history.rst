@@ -8,6 +8,15 @@ Version History
 
 .. towncrier release notes start
 
+v0.24.3 (2026-12-11)
+====================
+
+Other Changes and Additions
+---------------------------
+
+- In MTAOS ``init.yaml``, increased the PID ``max_integral`` limits for Camera dx and dy from 100 to 1000. (`RSO-1255 <https://rubinobs.atlassian.net//browse/RSO-1255>`_)
+
+
 v0.24.2 (2026-12-02)
 ====================
 
