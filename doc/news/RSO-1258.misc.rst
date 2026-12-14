@@ -1,0 +1,1 @@
+In MTAOS ``v14/_init.yaml``, increased the elevation delta limits from 9 to 90 deg and the rotation delta limit from 9 to 180 deg, so the closed loop no longer discards corrections after large elevation or rotator changes.
