@@ -8,6 +8,15 @@ Version History
 
 .. towncrier release notes start
 
+v0.24.4 (2026-12-15)
+====================
+
+Other Changes and Additions
+---------------------------
+
+- In MTAOS ``v14/_init.yaml``, increased the elevation delta limits from 9 to 90 deg and the rotation delta limit from 9 to 180 deg, so the closed loop no longer discards corrections after large elevation or rotator changes. (`RSO-1258 <https://rubinobs.atlassian.net//browse/RSO-1258>`_)
+
+
 v0.24.3 (2026-12-11)
 ====================
 
