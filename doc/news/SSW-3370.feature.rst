@@ -1,1 +1,0 @@
-MTHexapod: Added new ``visit_pairs_20261217`` configuration with the LUT derived by Aaron from the visit pairs analysis.
