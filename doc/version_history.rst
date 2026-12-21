@@ -8,6 +8,15 @@ Version History
 
 .. towncrier release notes start
 
+v0.24.5 (2026-12-21)
+====================
+
+New Features
+------------
+
+- MTHexapod: Added new ``visit_pairs_20261217`` configuration with the LUT derived by Aaron from the visit pairs analysis. (`SSW-3370 <https://rubinobs.atlassian.net//browse/SSW-3370>`_)
+
+
 v0.24.4 (2026-12-15)
 ====================
 
